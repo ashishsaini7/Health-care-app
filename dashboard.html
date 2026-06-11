@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Health Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+🩺 HealthCare AI
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="chatbot.html">Chatbot</a></li>
+<li><a href="doctors.html">Doctors</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+
+</ul>
+
+<button id="darkBtn">🌙</button>
+<button onclick="logoutUser()">
+Logout
+</button>
+
+</nav>
+
+<div class="dashboard">
+
+<h1>Health Dashboard</h1>
+
+<!-- Stats -->
+
+<div class="stats-grid">
+
+<div class="stat-card">
+<h2 id="appointmentCount">0</h2>
+<p>Appointments</p>
+</div>
+
+<div class="stat-card">
+<h2 id="medicineCount">0</h2>
+<p>Medicines</p>
+</div>
+
+<div class="stat-card">
+<h2 id="waterCount">0</h2>
+<p>Glasses of Water</p>
+</div>
+
+<div class="stat-card">
+<h2 id="healthScore">100</h2>
+<p>Health Score</p>
+</div>
+
+</div>
+
+<!-- BMI -->
+
+<div class="section">
+
+<h2>BMI Calculator</h2>
+
+<input
+type="number"
+id="height"
+placeholder="Height (cm)"
+>
+
+<input
+type="number"
+id="weight"
+placeholder="Weight (kg)"
+>
+
+<button onclick="calculateBMI()">
+Calculate BMI
+</button>
+
+<h3 id="bmiResult"></h3>
+
+</div>
+
+<!-- Water Tracker -->
+
+<div class="section">
+
+<h2>Water Intake Tracker</h2>
+
+<button onclick="addWater()">
++ Add Glass
+</button>
+
+</div>
+
+<!-- Medicine Reminder -->
+
+<div class="section">
+
+<h2>Medicine Reminder</h2>
+
+<input
+type="text"
+id="medicineName"
+placeholder="Medicine Name"
+>
+
+<button onclick="addMedicine()">
+Add Medicine
+</button>
+
+<ul id="medicineList"></ul>
+
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+<script src="auth.js"></script>
+
+</body>
+
+</html>

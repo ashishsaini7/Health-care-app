@@ -1,0 +1,177 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f5f9ff;
+height:100vh;
+}
+
+.container{
+display:flex;
+height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:250px;
+background:#0a66ff;
+color:white;
+padding:25px;
+display:flex;
+flex-direction:column;
+}
+
+.sidebar h2{
+margin-bottom:30px;
+}
+
+.sidebar a{
+color:white;
+text-decoration:none;
+padding:12px;
+margin:5px 0;
+border-radius:8px;
+transition:.3s;
+}
+
+.sidebar a:hover{
+background:rgba(255,255,255,.2);
+}
+
+/* Main */
+
+.main{
+flex:1;
+display:flex;
+flex-direction:column;
+}
+
+/* Header */
+
+.chat-header{
+background:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #ddd;
+}
+
+#darkBtn{
+padding:10px 15px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* Chat */
+
+.chat-box{
+flex:1;
+padding:20px;
+overflow-y:auto;
+}
+
+.bot-message{
+background:#e7f0ff;
+padding:15px;
+border-radius:15px;
+max-width:70%;
+margin-bottom:15px;
+}
+
+.user-message{
+background:#0a66ff;
+color:white;
+padding:15px;
+border-radius:15px;
+max-width:70%;
+margin-left:auto;
+margin-bottom:15px;
+}
+
+/* Input */
+
+.chat-input{
+display:flex;
+padding:20px;
+gap:10px;
+background:white;
+border-top:1px solid #ddd;
+}
+
+.chat-input input{
+flex:1;
+padding:15px;
+border:1px solid #ccc;
+border-radius:10px;
+}
+
+.chat-input button{
+padding:15px;
+border:none;
+background:#0a66ff;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* Doctor Card */
+
+.doctor-card{
+background:white;
+padding:20px;
+border-radius:15px;
+margin-top:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.doctor-card h3{
+color:#0a66ff;
+margin-bottom:10px;
+}
+
+.doctor-card button{
+padding:10px 15px;
+margin-top:10px;
+border:none;
+background:#0a66ff;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* Emergency */
+
+.emergency{
+background:#ffe5e5;
+padding:15px;
+border-left:5px solid red;
+border-radius:10px;
+margin-top:15px;
+}
+
+/* Dark Mode */
+
+.dark{
+background:#111;
+color:white;
+}
+
+.dark .chat-header{
+background:#222;
+}
+
+.dark .chat-input{
+background:#222;
+}
+
+.dark .doctor-card{
+background:#333;
+color:white;
+}
